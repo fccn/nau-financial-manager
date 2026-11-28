@@ -1,6 +1,8 @@
 #Variables
 PYTHON_PATH_ENV_APP=$(shell which python)
 POETRY = poetry
+# Keep in sync with POETRY_VERSION in docker/Dockerfile
+POETRY_VERSION ?= 2.5.2
 SRC_DIR = src
 TEST_DIR = tests
 POETRY_RUN = poetry run
@@ -137,8 +139,8 @@ create-token: ## create token for admin user
 .PHONY: create-token
 
 install-poetry: ## Install Poetry
-	@echo "Installing Poetry..."
-	@curl -sSL https://install.python-poetry.org | python -
+	@echo "Installing Poetry $(POETRY_VERSION)..."
+	@curl -sSL https://install.python-poetry.org | python - --version $(POETRY_VERSION)
 .PHONY: install-poetry
 
 install-packages: ## Install all project dependencies

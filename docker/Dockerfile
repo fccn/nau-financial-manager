@@ -30,6 +30,8 @@ ENV ENV=${ENV} \
   PIP_DISABLE_PIP_VERSION_CHECK=on \
   PIP_DEFAULT_TIMEOUT=100 \
   # poetry:
+  # the version is read by the installer, keep in sync with POETRY_VERSION in the Makefile
+  POETRY_VERSION=2.5.2 \
   POETRY_NO_INTERACTION=1 \
   POETRY_VIRTUALENVS_CREATE=false \
   POETRY_CACHE_DIR='/var/cache/pypoetry' \
