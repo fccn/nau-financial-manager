@@ -9,7 +9,6 @@ https://docs.djangoproject.com/en/4.2/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/4.2/ref/settings/
 """
-import codecs
 import copy
 import os
 from pathlib import Path
@@ -33,7 +32,7 @@ def get_env_setting(env_variable, default=None):
 CONFIG_FILE = get_env_setting("FINANCIAL_MANAGER_CFG", "./config.yml")
 
 # Load the configuration from an YAML file and expose the configurations on a `CONFIG` object.
-with codecs.open(CONFIG_FILE, encoding="utf-8") as f:
+with open(CONFIG_FILE, encoding="utf-8") as f:
     CONFIG = yaml.safe_load(f)
 
     # Add the key/values from config into the global namespace of this module.
