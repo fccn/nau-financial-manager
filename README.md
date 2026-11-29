@@ -21,7 +21,7 @@ OR
 This guide is to setup project using `poetry` with Python version 3.11.4 for the project.
 optional: you can use docker files to get instances of database and application.
 
-## Setting up `poetry`(version 1.5.1) with Python 3.11.4
+## Setting up `poetry` (version 2.5.2) with Python 3.11.4
 
 One dependency of poetry is `pyenv`.
 
@@ -49,7 +49,7 @@ fi
 #### Install `poetry` Linux
 
 ```bash
-curl -sSL https://install.python-poetry.org | python3 -
+curl -sSL https://install.python-poetry.org | python3 - --version 2.5.2
 ```
 
 #### Install `poetry` MacOS
