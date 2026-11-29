@@ -5,7 +5,7 @@ description = "Manage financial information for NAU"
 authors = ["Tiago Silva <tsilva@quanticosolutions.com>, José Augusto Oliveira <joliveira@quanticosolutions.com>, Ivo branco <ivo.branco@fcn.pt>"]
 readme = "README.md"
 classifiers = [
-    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.14",
     "Framework :: Django :: 5.2",
     "Framework :: Celery",
     "Intended Audience :: Education",
@@ -34,6 +34,10 @@ django-celery-results = "2.3.1"
 django-storages = "^1.14.2"
 boto3 = "^1.33.4"
 gunicorn = "21.2.0"
+# django-auditlog, django-countries, django-safedelete and drf-yasg import pkg_resources,
+# which is part of setuptools. The Python images stopped including setuptools on 3.12,
+# and setuptools removes pkg_resources on its newer versions.
+setuptools = ">=78.1.1,<81"
 
 [tool.poetry.dev-dependencies]
 pre-commit = "^3.3.3"

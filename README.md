@@ -18,10 +18,10 @@ OR
 
 ## Preparing enviromnent
 
-This guide is to setup project using `poetry` with Python version 3.11.4 for the project.
+This guide is to setup project using `poetry` with Python version 3.14 for the project.
 optional: you can use docker files to get instances of database and application.
 
-## Setting up `poetry`(version 1.5.1) with Python 3.11.4
+## Setting up `poetry`(version 1.5.1) with Python 3.14
 
 One dependency of poetry is `pyenv`.
 
@@ -63,15 +63,15 @@ brew install poetry
 Navigate to the folder project and execute:
 
 ```bash
-pyenv install 3.11.4
-pyenv local 3.11.4
+pyenv install 3.14
+pyenv local 3.14
 ```
 
 ## Create and activate a virtual environment
 
 ```bash
-poetry env use 3.11.4
-poetry env use -- $HOME/.pyenv/versions/3.11.4/bin/python
+poetry env use 3.14
+poetry env use -- $(pyenv which python)
 
 # Activate the virtual environment
 poetry shell
