@@ -10,7 +10,7 @@ ARG DOCKER_USER=nau-financial-manager
 ARG STATIC_ROOT=/nau/nau-financial-manager/static
 
 # ---- Base image ----
-FROM python:3.11-slim AS core
+FROM python:3.14-slim AS core
 
 # Create a group and user to run our app
 
